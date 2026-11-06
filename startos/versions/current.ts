@@ -5,7 +5,9 @@ import { nextcloudDavUrl } from '../utils'
 export const current = VersionInfo.of({
   version: '0.21.8-beta.24.9:0',
   releaseNotes: {
-    en_US: `- Requires StartOS 0.4.3 or newer, as 0.21.8-beta.24.7:0 did. A server on an older StartOS is not offered it; update StartOS first.
+    en_US: `Lightning XBT, packaged by Kilombino: Paul Lamb's Lightning Fork 0.21.8-beta.24.9:0 as it is, with dashboard 1.3.2-blake2b.24.9-xbt1 (Paul's 1.3.2-blake2b.24.9 plus the Lightning XBT name and this package's ports). Lightning Fork's own notes follow.
+
+- Requires StartOS 0.4.3 or newer, as 0.21.8-beta.24.7:0 did. A server on an older StartOS is not offered it; update StartOS first.
 - Coins mined to this wallet: a block's reward paid straight to the node's wallet can't be spent until the network would relay a spend of it, which on this chain can take months, and until then it isn't in your balance. The dashboard now says so: a note above the transaction list gives how much is maturing and when it can be spent, each reward reads Mining reward with its wait, and a send or a channel open that it can't cover says the money is there but still maturing. Max already left these coins out. \`lncli listchaintxns\` shows from which block a reward can be spent (\`spendable_height\`), and \`lncli listunspent --include_immature\` lists the rewards still maturing.
 - After RDTS expires on 2027-09-01, Bitcoin Knots needs only 100 blocks again for coins mined from then on. The wallet now follows that too, finding where the change falls on the chain itself, rather than holding such coins for 180 days. Until then nothing changes.
 - Dashboard 1.3.2-blake2b.24.9: the maturing coins (see above), and the same figures in the phone app's API for the next app release.
