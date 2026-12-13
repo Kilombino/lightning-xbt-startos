@@ -31,7 +31,7 @@ export const manifest = setupManifest({
       // for two platforms ("cannot overwrite digest"). The tag is never moved
       // once published. What it resolved to when this version was released,
       // to compare with `docker buildx imagetools inspect <tag>`:
-      //   index sha256:DASHBOARD_IMAGE_DIGEST
+      //   index sha256:6ed9ed115444dd99a23be355674f22922451a43fa4b8a430e1ee6131f942c4fc
       // The Makefile refuses to pack while a digest placeholder is in
       // place, for a future edit that forgets this line.
       source: {
