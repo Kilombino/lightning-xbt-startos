@@ -5,8 +5,8 @@ Paul Lamb's [Lightning Fork](https://github.com/paulscode/lightning-fork) packag
 ([paulscode/lightning-fork-startos](https://github.com/paulscode/lightning-fork-startos)),
 unchanged except for the package id (`lightning-xbt`, so it installs beside
 Lightning Fork), its name, and the dashboard image, built from
-[Kilombino/umbrel-lightning-fork `lightning-xbt-24.4`](https://github.com/Kilombino/umbrel-lightning-fork/tree/lightning-xbt-24.4):
-Paul's 1.3.2-blake2b.24.4, which already carries Kilombino's
+[Kilombino/umbrel-lightning-fork `lightning-xbt-24.9`](https://github.com/Kilombino/umbrel-lightning-fork/tree/lightning-xbt-24.9):
+Paul's 1.3.2-blake2b.24.9, which already carries Kilombino's
 [umbrel-lightning-fork#1](https://github.com/paulscode/umbrel-lightning-fork/pull/1) and
 [#2](https://github.com/paulscode/umbrel-lightning-fork/pull/2), plus one commit
 that names it Lightning XBT and shows this package's ports. All credit to Paul Lamb;
